@@ -1,0 +1,24 @@
+.dashboard {
+  &__quickLinks {
+    border: 1px solid var(--border);
+    padding: 1rem;
+    flex: 1;
+  }
+  &__devices {
+    border: 1px solid var(--border);
+    padding: 1rem;
+    flex: 2;
+  }
+}
+
+.flexRow {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 767px) {
+  .flexRow {
+    flex-direction: column;
+  }
+}
